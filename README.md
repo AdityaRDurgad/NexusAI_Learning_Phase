@@ -233,18 +233,25 @@ Insufficient information.
 
 ## Evaluation
 
-`python evaluate.py --n 8` reports, per question type (inference / comparison / temporal / null):
-accuracy, evidence recall (how many gold articles the agent cited) and average tool calls.
-Question type	n	Accuracy	Evidence recall	Avg tool calls
+Evaluated with `python evaluate.py` on random samples of MultiHop-RAG questions (Gemini `gemini-3.5-flash-lite`, 609-article index, FAISS + MiniLM).
 
-inference	    4	1.00	    0.69	          8.8
+| Question type | Questions | Accuracy | Evidence recall | Avg. tool calls |
+|---|---:|---:|---:|---:|
+| Inference | 4 | 1.00 | 0.69 | 8.8 |
+| Comparison | 2 | 0.50 | 0.83 | 8.0 |
+| Temporal | 2 | 1.00 | 0.83 | 7.5 |
+| Null (unanswerable) | 4 | 1.00 | n/a | 5.5 |
 
-comparison	  2	0.50	    0.83	          8.0
+**Metrics**
+- **Accuracy:** the gold answer appears in the agent's answer. For null questions, the agent must say the information is insufficient.
+- **Evidence recall:** the share of the dataset's gold evidence articles that the agent cited. It is not defined for null questions, which have no evidence.
+- **Avg. tool calls:** the number of search, read and record calls per question.
 
-temporal	    2	1.00	    0.83	          7.5
-
-null 	        4	1.00      n/a	            5.5
-(unanswerable)
+**Notes**
+- Samples are small (n = 2–4 per type, 12 in total), so these numbers are indicative, not a benchmark.
+- Answer matching is string-based, so it can mark correct answers wrong and vice versa.
+- Recall is lower than accuracy because the agent can answer correctly after finding only some of the gold articles.
+- On all four unanswerable questions the agent replied "Insufficient information" instead of guessing.
 ## Limitations
 * Answer matching in `evaluate.py` is string-based and approximate.
 * Quality depends on the LLM's tool-calling ability; very small models loop or skip searches.
