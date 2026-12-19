@@ -1,0 +1,25 @@
+# Agent framework
+langchain>=0.3
+langchain-core>=0.3
+langchain-community>=0.3
+langgraph>=0.2
+
+# Retrieval
+faiss-cpu
+sentence-transformers
+langchain-huggingface
+
+# Dataset download
+huggingface_hub
+datasets
+
+# Utilities
+python-dotenv
+tqdm
+rich
+
+# --- LLM provider: install ONE (or more) of these ---
+langchain-openai          # OpenAI (default)
+# langchain-anthropic     # Anthropic Claude
+# langchain-google-genai  # Google Gemini (has a free tier)
+# langchain-groq          # Groq (has a free tier)

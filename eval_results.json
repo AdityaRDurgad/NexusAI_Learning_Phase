@@ -1,0 +1,66 @@
+[
+  {
+    "query": "Who is the individual that, according to a 'Fortune' article, shared a vision for AI at OpenAI's developer conference, is reported by 'TechCrunch' to be launching a new venture following his departure from OpenAI, and is simultaneously described as both brilliant and caring, as well as being implicated in a lack of transparency with the board?",
+    "gold": "Sam Altman",
+    "pred": "**Answer:**\nThe individual is Sam Altman, former CEO of OpenAI.\n\n**Evidence:**\n- A *Fortune* article reported that Altman was the main speaker showcasing a vision for the future of AI agents at OpenAI's first developer conference [D0333].\n- *TechCrunch* reported that Altman was planning to launch a new venture following his departure from OpenAI [D0416].\n- Altman is described as brilliant and caring in statements cited by *TechCrunch* (specifically characterized by his brother Jack Altman as one of the industry's most \"brilliant\" and \"caring\" people) [D0517].\n- Altman was implicated in a lack of transparency with the board, with OpenAI's official blog post stating that his departure followed a review concluding he \"wasn't consistently candid in his communications\" with board members [D0517].\n\n**Gaps / uncertainty:**\nNone.",
+    "correct": true,
+    "evidence_recall": 0.75,
+    "tool_calls": 10
+  },
+  {
+    "query": "Does the TechCrunch article suggest that Alameda Research misused FTX customer funds for unauthorized purposes, while the Fortune article claims that Alameda Research's business practices with FTX were legal, and how does this compare to The Verge's assertion that Alameda was managing losses to maintain FTX's balance sheet?",
+    "gold": "Contradictory",
+    "pred": "**Answer:**\nYes, TechCrunch covers witness testimony (such as from Caroline Ellison) detailing how billions in FTX customer funds were used to repay lenders and finance ventures [D0010]. Meanwhile, Fortune reports on the defense team\u2019s opening statement arguing that Alameda and FTX's business practices were legal and that Alameda acted legitimately as a customer, payment processor, and market maker [D0032]. This contrasts with The Verge's reporting\u2014based on trial testimony from insiders like Gary Wang and Caroline Ellison\u2014that Alameda functioned as FTX's \"sin-eater\" by absorbing hundreds of millions in trading losses onto its own balance sheet to protect FTX's public financial image [D0122, D0306].\n\n**Evidence:**\n- TechCrunch reports on Caroline Ellison and other witnesses testifying that approximately $14 billion in customer funds were used under Sam Bankman-Fried\u2019s direction to repay debts to lenders and fund ventures [D0010].\n- Fortune reports on defense attorney Mark Cohen's opening arguments claiming that Alameda was a successful hedge fund, FTX was a successful company, and their business practices were legal and reasonable [D0032].\n- The Verge reports that Alameda absorbed massive trading losses (such as an exploit loss worth hundreds of millions of dollars) onto its own books to prevent FTX's balance sheets from looking bad to investors [D0122, D0306].\n\n**Gaps / uncertainty:**\nNone",
+    "correct": false,
+    "evidence_recall": 0.6666666666666666,
+    "tool_calls": 11
+  },
+  {
+    "query": "Between the Sporting News report on NBA Rookie of the Year odds published on October 4, 2023, and the Sporting News report on line shopping in sports betting published on November 6, 2023, was the role of sportsbooks in setting betting lines and odds inconsistent?",
+    "gold": "no",
+    "pred": "**Answer:**\nNo, the role of sportsbooks in setting betting lines and odds was consistent across both reports. Both articles describe how sportsbooks and their oddsmakers establish initial lines and odds using models and data, and how these lines subsequently shift based on factors like public betting patterns, liabilities, and new information [D0063, D0061].\n\n**Evidence:**\n- The October 4, 2023 Sporting News report notes that preseason odds are crafted by oddsmakers and adjust over time as data and performance statistics become available [D0063].\n- The November 6, 2023 Sporting News report details that sportsbooks employ oddsmakers and computer models using analytics, statistics, and news to set lines, which then change based on public betting and liability [D0061].\n\n**Gaps / uncertainty:**\n- None",
+    "correct": true,
+    "evidence_recall": 1.0,
+    "tool_calls": 7
+  },
+  {
+    "query": "Does the Yahoo News article attribute the ineffectiveness on climate issues to the Biden administration's cluelessness, while the Engadget article suggests that society is being negatively impacted by the interconnectedness of climate change, the modern internet, and authoritarianism?",
+    "gold": "Yes",
+    "pred": "**Answer:** Yes, the Yahoo News article reports that climate scientist Peter Kalmus considers the Biden administration to be \"clueless on climate,\" while the Engadget excerpt discusses how the combination of climate change, the modern internet, and rising authoritarianism forms a political-economic landscape that impedes climate action and the energy transition.\n\n**Evidence:**\n- The Yahoo News article states that climate scientist Peter Kalmus thinks \"civilization is on the path to break down, the Biden administration is clueless on climate...\" [D0234].\n- The Engadget article explores how the forces of rising authoritarianism, climate change, and tech platforms/the internet interact to create a social landscape and media ecology that obstruct climate action and infrastructure building [D0235].\n\n**Gaps / uncertainty:** None",
+    "correct": true,
+    "evidence_recall": 1.0,
+    "tool_calls": 5
+  },
+  {
+    "query": "What group of people can utilize the options provided by team golf events to place bets on outcomes or engage in prop betting, and also capitalize on the hype generated around events to potentially profit, as reported by Sporting News?",
+    "gold": "Bettors",
+    "pred": "**Answer:**\nBettors (or golf fans/sports bettors) can utilize the betting options and prop bets available for team golf events (such as the Ryder Cup and the Presidents Cup) as reported by Sporting News [D0208]. However, the retrieved documents do not mention capitalizing on the event's hype to potentially profit.\n\n**Evidence:**\n- Sporting News reports that betting on team golf events like the Ryder Cup and the Presidents Cup offers options such as betting on winning teams, individual match outcomes, and prop bets [D0208].\n\n**Gaps / uncertainty:**\n- The specific detail about \"capitalizing on the hype generated around events to potentially profit\" is not explicitly mentioned or verified in the provided Sporting News articles.",
+    "correct": true,
+    "evidence_recall": 0.5,
+    "tool_calls": 6
+  },
+  {
+    "query": "After TechCrunch reported on October 31, 2023, that Google paid billions to secure its default search engine position, and again on December 15, 2023, citing AI's harms to news publishers' bottom lines, did the news source maintain consistency in its portrayal of Google's market behavior?",
+    "gold": "Yes",
+    "pred": "**Answer:**\nYes, TechCrunch maintained consistency in its reporting by consistently framing Google's market behavior through the lens of alleged anticompetitive practices, monopoly power, and harm to competitors and publishers across both reports.\n\n**Evidence:**\n* On October 31, 2023, TechCrunch reported on the U.S. antitrust trial revealing that Google paid $26.3 billion in 2021 to secure default search engine positions across platforms, detailing arguments from the Department of Justice and competitors that these exclusive deals blocked competition [D0238].\n* On December 15, 2023, TechCrunch reported on a class-action antitrust lawsuit filed by news publishers against Google, detailing claims that Google uses its dominant market position, older search features, and new AI technologies (such as SGE and Bard) to siphon off traffic, content, and ad revenue to the detriment of publishers' bottom lines [D0034].\n\n**Gaps / uncertainty:**\n* None",
+    "correct": true,
+    "evidence_recall": 0.6666666666666666,
+    "tool_calls": 8
+  },
+  {
+    "query": "Which company has been accused of both manipulating its search services to maximize ad revenue according to 'The Age' and entering into default search engine deals with tech giants like Apple as reported by 'The Verge', while also being critiqued for its product Gemini's performance by 'TechCrunch' and facing a class action antitrust suit from news publishers as per another 'TechCrunch' article?",
+    "gold": "Google",
+    "pred": "**Answer:**\nGoogle (and its parent company Alphabet) is the company facing all of these reports, allegations, and lawsuits across the specified publications [D0033, D0015, D0127, D0034].\n\n**Evidence:**\n- *The Age* reported on allegations that Google manipulates search queries to maximize ad revenue [D0033].\n- *The Verge* covered default search engine agreements between Google and tech giants such as Apple [D0015].\n- *TechCrunch* published critiques regarding the performance and capabilities of Google's AI product, Gemini [D0127].\n- Another *TechCrunch* article reported on a class action antitrust lawsuit filed against Google and Alphabet by news publishers concerning search and AI harms [D0034].\n\n**Gaps / uncertainty:**\n- None.",
+    "correct": true,
+    "evidence_recall": 1.0,
+    "tool_calls": 9
+  },
+  {
+    "query": "Who is the individual facing a criminal trial on fraud and conspiracy charges, whose alleged success with a crypto exchange is claimed to be based on falsehoods, admitted to being informed of a significant financial discrepancy after judicial prompting, and is accused by the prosecution of intentionally committing fraud for personal gain, as reported by TechCrunch, Fortune, The Verge, and again by TechCrunch?",
+    "gold": "Sam Bankman-Fried",
+    "pred": "**Answer:**\nThe individual is Sam Bankman-Fried, the founder and former CEO of the bankrupt cryptocurrency exchange FTX, who faced a criminal trial on multiple counts of fraud and conspiracy [D0011, D0031, D0087]. \n\n**Evidence:**\n- Sam Bankman-Fried is on trial for fraud and conspiracy charges related to the collapse of the crypto exchange FTX [D0011, D0087].\n- Prosecutors argued that his and FTX's apparent success was built on falsehoods and lies, and that he intentionally committed fraud for personal gain [D0032, D0163].\n\n**Gaps / uncertainty:**\n- Certain specific details mentioned in the prompt\u2014such as being \"informed of a significant financial discrepancy after judicial prompting\"\u2014are not explicitly mentioned or verified in the retrieved document collection regarding Sam Bankman-Fried.",
+    "correct": true,
+    "evidence_recall": 0.5,
+    "tool_calls": 10
+  }
+]
