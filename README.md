@@ -236,9 +236,13 @@ Insufficient information.
 `python evaluate.py --n 8` reports, per question type (inference / comparison / temporal / null):
 accuracy, evidence recall (how many gold articles the agent cited) and average tool calls.
 Question type	n	Accuracy	Evidence recall	Avg tool calls
+
 inference	    4	1.00	    0.69	          8.8
+
 comparison	  2	0.50	    0.83	          8.0
+
 temporal	    2	1.00	    0.83	          7.5
+
 null 	        4	1.00      n/a	            5.5
 (unanswerable)
 ## Limitations
